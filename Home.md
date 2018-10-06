@@ -1,12 +1,11 @@
 <img align="center" src="http://i.imgur.com/0K3Kb8Q.png">
+<br><br>
+
 # Adventure Backpack
-
-
-***
 
 Adventure Backpack adds over 70 different backpacks to Minecraft. They store items and fluids, are inmune to lava and fire, and keep their inventory when dropped. Also they place themselves as a block when the player dies to prevent losing the items inside.
 
-## [DOWNLOADS](http://www.curse.com/mc-mods/minecraft/225063-adventure-backpack)
+### [DOWNLOADS](https://github.com/HAN-105/Adventure-Backpack/releases)
 
 ***
 ### Backpack Utilities
