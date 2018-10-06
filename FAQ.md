@@ -1,4 +1,4 @@
-#Frequently Asked Questions
+# Frequently Asked Questions
 
 #### 0. I had a crash/error/something bad happened! What do?  
   
